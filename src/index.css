@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', ui-rounded, 'Nunito', system-ui, -apple-system, sans-serif;
+    --font-body: 'Nunito', ui-rounded, system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Smooth tap feedback for Android touch screens */
+button, label[role="button"] {
+  touch-action: manipulation;
+}
